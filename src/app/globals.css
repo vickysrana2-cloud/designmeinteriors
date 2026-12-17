@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme {
+  --font-sans: var(--font-roboto), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-roboto), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-roboto), system-ui, -apple-system, sans-serif;
   --color-brand-bg: #F5F2EC;
   --color-brand-surface: #FCFBF8;
   --color-brand-sand: #E8E1D7;
@@ -116,8 +119,9 @@
     --ring: #9A8060;
     --radius: 0.25rem;
 
-    --font-serif: var(--font-fraunces), Georgia, serif;
-    --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+    --font-serif: var(--font-roboto), system-ui, -apple-system, sans-serif;
+    --font-sans: var(--font-roboto), system-ui, -apple-system, sans-serif;
+    --font-mono: var(--font-roboto), system-ui, -apple-system, sans-serif;
   }
 
   .dark {
@@ -174,7 +178,11 @@ a, button, input, select, textarea, [role="button"] {
 }
 
 h1, h2, h3, h4, .font-serif-heading {
-  font-family: var(--font-serif);
+  font-family: var(--font-roboto), system-ui, -apple-system, sans-serif;
+}
+
+.font-roboto {
+  font-family: var(--font-roboto), system-ui, -apple-system, sans-serif;
 }
 
 .bg-glass {

@@ -1,25 +1,31 @@
 import { Project } from "@/types/project";
 
 export const villasSanctuary: Project = {
-  slug: "villas-sanctuary",
-  title: "The Teak & Terracotta Villa",
-  category: "residential",
-  location: "Civil Lines, Nagpur",
-  year: "2024",
-  area: "650 m²",
-  shortDescription: "A multi-generational family villa in Civil Lines featuring handcrafted teakwood joinery, Italian marble flooring, and climate-responsive courtyard layouts.",
-  description: "Located in the quiet upscale neighborhood of Civil Lines, Nagpur, this luxury private villa combines contemporary Indian architectural sensibilities with climate-responsive design. Open courtyard layouts allow natural cross-ventilation during Nagpur summers, while double-height living spaces are wrapped in rich teakwood wall paneling and Italian marble flooring.",
+  slug: "kamal-chowk-residence",
+  title: "Kamal Chowk Residence",
+  category: "Residential",
+  location: "Kamal Chowk",
+  year: "2026",
+  area: "2,500 sq. ft.",
+  shortDescription: "A contemporary luxury living space featuring elegant sage-green wall panelling, warm wooden finishes, premium marble flooring, custom-designed furniture, and layered ambient lighting.",
+  description: "A contemporary luxury living space featuring elegant sage-green wall panelling, warm wooden finishes, premium marble flooring, custom-designed furniture, and layered ambient lighting. Thoughtfully composed with wooden display shelving, upholstered sofas, decorative wall mouldings, modern ceiling lighting, and a custom TV unit.",
   architect: "DesignMeInteriors Studio",
   featured: true,
-  image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
-  secondaryImages: [
-    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
-    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+  image: "/project_img/Kamal chock residential project.png",
+  technologies: [
+    "Warm Wooden Finishes",
+    "Premium Marble Flooring",
+    "Modern Ceiling Lighting",
+    "Layered Ambient Lighting",
   ],
-  technologies: ["Custom Teakwood Joinery", "Italian Marble Flooring", "Smart Automated Lighting", "Thermal Heat-Insulated Glazing"],
-  features: ["Internal Zen Courtyard", "Double-Height Living Salon", "Private Home Theatre", "Custom Modular Kitchen & Island"],
+  features: [
+    "Wooden Display Shelving",
+    "Upholstered Sofas & Custom Furniture",
+    "Sage-Green Panelling & Decorative Wall Mouldings",
+    "Custom Floating TV Unit",
+  ],
   seo: {
-    title: "The Teak & Terracotta Villa - Luxury Civil Lines Estate | DesignMeInteriors",
-    description: "A multi-generational family villa in Civil Lines featuring handcrafted teakwood joinery, Italian marble flooring, and climate-responsive courtyard layouts."
+    title: "Kamal Chowk Residence — Residential Interior Design | DesignMeInteriors",
+    description: "A contemporary luxury living space featuring elegant sage-green wall panelling, warm wooden finishes, premium marble flooring, custom-designed furniture, and layered ambient lighting."
   }
 };

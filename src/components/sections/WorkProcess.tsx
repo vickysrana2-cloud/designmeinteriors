@@ -108,7 +108,7 @@ export default function WorkProcess() {
             <div className="relative hidden min-h-[270px] md:col-span-5 md:block">
               <div className="absolute right-0 top-0 h-[270px] w-[92%] overflow-hidden rounded-bl-[32px] rounded-tl-[150px]">
                 <img
-                  src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=85"
+                  src="/images/living room opt 2.png"
                   alt="Thoughtful interior design"
                   className="h-full w-full object-cover"
                 />
@@ -133,7 +133,7 @@ export default function WorkProcess() {
             {/* MOBILE HERO IMAGE */}
             <div className="relative h-[220px] overflow-hidden rounded-[28px] md:hidden">
               <img
-                src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85"
+                src="/images/living room opt 2.png"
                 alt="Thoughtful interior design"
                 className="h-full w-full object-cover"
               />

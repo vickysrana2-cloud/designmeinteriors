@@ -57,11 +57,10 @@ export function ProcessAccordion() {
         {PROCESS_STEPS.map((item, index) => (
           <div
             key={item.step}
-            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-              activeIndex === index
-                ? "opacity-100"
-                : "opacity-0"
-            }`}
+            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${activeIndex === index
+              ? "opacity-100"
+              : "opacity-0"
+              }`}
           >
             <img
               src={item.image}
@@ -151,30 +150,29 @@ export function ProcessAccordion() {
                     value={`item-${index}`}
                     className={`
                       overflow-hidden
+                      rounded-2xl
                       border
                       px-5
                       transition-all
                       duration-500
                       md:px-7
-                      ${
-                        isActive
-                          ? "border-white/50 bg-white/[0.94]"
-                          : "border-white/20 bg-black/20 backdrop-blur-md"
+                      ${isActive
+                        ? "border-white/50 bg-white/[0.94]"
+                        : "border-white/20 bg-black/20 backdrop-blur-md"
                       }
                     `}
                   >
                     <AccordionTrigger
-                      className="py-6 hover:no-underline md:py-7"
+                      className="cursor-pointer py-6 hover:no-underline md:py-7"
                     >
                       <div className="flex w-full items-center gap-4 text-left sm:gap-5">
                         {/* NUMBER */}
                         <span
                           className={`
                             font-serif text-lg transition-colors duration-500
-                            ${
-                              isActive
-                                ? "text-[#9A8060]"
-                                : "text-white/60"
+                            ${isActive
+                              ? "text-[#9A8060]"
+                              : "text-white/60"
                             }
                           `}
                         >
@@ -185,17 +183,15 @@ export function ProcessAccordion() {
                         <div
                           className={`
                             flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border transition-all duration-500 md:h-11 md:w-11
-                            ${
-                              isActive
-                                ? iconMeta.bgActive
-                                : iconMeta.bgInactive
+                            ${isActive
+                              ? iconMeta.bgActive
+                              : iconMeta.bgInactive
                             }
                           `}
                         >
                           <IconComponent
-                            className={`h-5 w-5 transition-colors duration-500 ${
-                              isActive ? iconMeta.colorActive : iconMeta.colorInactive
-                            }`}
+                            className={`h-5 w-5 transition-colors duration-500 ${isActive ? iconMeta.colorActive : iconMeta.colorInactive
+                              }`}
                             strokeWidth={1.85}
                           />
                         </div>
@@ -204,10 +200,9 @@ export function ProcessAccordion() {
                         <span
                           className={`
                             flex-1 font-serif text-lg leading-tight transition-colors duration-500 md:text-xl
-                            ${
-                              isActive
-                                ? "text-[#242321]"
-                                : "text-white"
+                            ${isActive
+                              ? "text-[#242321]"
+                              : "text-white"
                             }
                           `}
                         >
@@ -219,10 +214,9 @@ export function ProcessAccordion() {
                     <AccordionContent
                       className={`
                         pb-7 pl-[84px] pr-4 text-sm leading-7
-                        ${
-                          isActive
-                            ? "text-[#706B63]"
-                            : "text-white/70"
+                        ${isActive
+                          ? "text-[#706B63]"
+                          : "text-white/70"
                         }
                       `}
                     >

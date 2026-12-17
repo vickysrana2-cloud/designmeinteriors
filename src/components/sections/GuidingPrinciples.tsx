@@ -46,9 +46,6 @@ const PHILOSOPHY = [
 export function GuidingPrinciples() {
   return (
     <section className="relative overflow-hidden bg-[#F3EEE7]">
-      {/* Decorative circles */}
-      <div className="pointer-events-none absolute -right-32 top-10 h-[380px] w-[380px] rounded-full border border-[#D9CCBC]/40" />
-      <div className="pointer-events-none absolute -right-16 top-24 h-[260px] w-[260px] rounded-full border border-[#D9CCBC]/30" />
 
       <div
         className="
@@ -128,14 +125,13 @@ export function GuidingPrinciples() {
                     group relative
                     overflow-hidden
                     border-[#D5CEC3]
-                    ${
-                      index === 0
-                        ? "border-b md:border-r"
-                        : index === 1
-                          ? "border-b"
-                          : index === 2
-                            ? "border-b md:border-b-0 md:border-r"
-                            : ""
+                    ${index === 0
+                      ? "border-b md:border-r"
+                      : index === 1
+                        ? "border-b"
+                        : index === 2
+                          ? "border-b md:border-b-0 md:border-r"
+                          : ""
                     }
                   `}
                 >
@@ -268,12 +264,6 @@ export function GuidingPrinciples() {
               It should feel like home.
             </span>
           </p>
-
-          <div className="hidden h-9 w-9 items-center justify-center rounded-full border border-[#CDBEAB] md:flex">
-            <span className="font-serif text-[11px] text-[#806344]">
-              DMI
-            </span>
-          </div>
         </motion.div>
       </div>
     </section>

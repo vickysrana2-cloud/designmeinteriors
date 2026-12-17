@@ -5,12 +5,11 @@ import { useRouter } from "next/navigation";
 import { LogOut, Shield, Home, Menu, X, User } from "lucide-react";
 import Link from "next/link";
 import { EnquiriesTab } from "@/components/admin/EnquiriesTab";
-import { BlogsTab } from "@/components/admin/BlogsTab";
 import { ReviewsTab } from "@/components/admin/ReviewsTab";
 
 export default function AdminDashboardPage() {
   const router = useRouter();
-  const [activeTab, setActiveTab] = useState<"enquiries" | "blogs" | "reviews">(
+  const [activeTab, setActiveTab] = useState<"enquiries" | "reviews">(
     "enquiries"
   );
   const [loggingOut, setLoggingOut] = useState(false);
@@ -73,7 +72,7 @@ export default function AdminDashboardPage() {
               mobileMenuOpen ? "flex" : "hidden md:flex"
             }`}
           >
-            <div className="w-full md:w-auto grid grid-cols-3 gap-1 rounded-2xl border border-[#2D2A26] bg-[#141312] p-1.5 text-center">
+            <div className="w-full md:w-auto grid grid-cols-2 gap-1 rounded-2xl border border-[#2D2A26] bg-[#141312] p-1.5 text-center">
               <button
                 onClick={() => {
                   setActiveTab("enquiries");
@@ -86,20 +85,6 @@ export default function AdminDashboardPage() {
                 }`}
               >
                 ENQUIRIES
-              </button>
-
-              <button
-                onClick={() => {
-                  setActiveTab("blogs");
-                  setMobileMenuOpen(false);
-                }}
-                className={`py-2 px-5 text-xs font-semibold uppercase tracking-wider rounded-xl transition-all ${
-                  activeTab === "blogs"
-                    ? "bg-[#9A7248] text-white font-bold shadow-md"
-                    : "text-[#9E978E] hover:text-white"
-                }`}
-              >
-                BLOGS
               </button>
 
               <button
@@ -144,7 +129,6 @@ export default function AdminDashboardPage() {
       {/* Main Tab Content */}
       <main className="flex-1 mx-auto max-w-[1600px] w-full px-4 sm:px-6 md:px-12 py-8">
         {activeTab === "enquiries" && <EnquiriesTab />}
-        {activeTab === "blogs" && <BlogsTab />}
         {activeTab === "reviews" && <ReviewsTab />}
       </main>
     </div>
