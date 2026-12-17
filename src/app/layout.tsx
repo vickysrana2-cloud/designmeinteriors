@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { Roboto } from "next/font/google";
 import "@/app/globals.css";
 import { WhatsAppFloat } from "@/components/layout/WhatsAppFloat";
 import { LoadingEffect } from "@/components/layout/LoadingEffect";
@@ -7,15 +7,9 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { buildLocalBusinessSchema, buildWebSiteSchema } from "@/lib/seo/structured-data";
 import { siteConfig } from "@/config/site";
 
-const fraunces = Fraunces({
+const roboto = Roboto({
   subsets: ["latin"],
-  variable: "--font-fraunces",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-roboto",
   display: "swap",
 });
 
@@ -85,12 +79,12 @@ export default function RootLayout({
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${fraunces.variable} ${inter.variable}`}
+      className={roboto.variable}
     >
       <head>
         <JsonLd data={[localBusinessSchema, webSiteSchema]} />
       </head>
-      <body className="min-h-screen flex flex-col antialiased bg-[#F5F2EC] text-[#242321]">
+      <body className={`${roboto.className} min-h-screen flex flex-col antialiased bg-[#F5F2EC] text-[#242321]`}>
         <LoadingEffect />
         {children}
         <WhatsAppFloat />

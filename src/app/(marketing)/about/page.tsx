@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Sparkles, Compass, Target, Clock, ShieldCheck, HeartHandshake, Lightbulb, MapPin, Calendar, Award } from "lucide-react";
-import { IMAGES, PROJECTS } from "@/data/images";
+import { IMAGES } from "@/data/images";
+import { getAllProjects } from "@/data/projects";
 import { services } from "@/data/services";
 import { GuidingPrinciples } from "@/components/sections/GuidingPrinciples";
 import { LeadershipTeam } from "@/components/sections/LeadershipTeam";
@@ -92,7 +93,7 @@ const PROCESS_STEPS = [
 ];
 
 export default function AboutPage() {
-  const featuredProjects = PROJECTS.slice(0, 4);
+  const featuredProjects = getAllProjects().slice(0, 4);
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: "Home", item: "/" },
     { name: "About", item: "/about" },
@@ -429,9 +430,10 @@ export default function AboutPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {featuredProjects.map((prj) => (
-              <div
-                key={prj.id}
-                className="group relative overflow-hidden rounded-3xl border border-[#D7D0C5] bg-[#F5F2EC] shadow-md hover:shadow-xl transition-all"
+              <Link
+                key={prj.slug}
+                href={`/projects/${prj.slug}`}
+                className="group relative block overflow-hidden rounded-3xl border border-[#D7D0C5] bg-[#F5F2EC] shadow-md hover:shadow-xl transition-all"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden">
                   <Image
@@ -451,7 +453,7 @@ export default function AboutPage() {
                     </h3>
                   </div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

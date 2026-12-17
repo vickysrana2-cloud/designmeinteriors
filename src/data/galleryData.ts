@@ -10,7 +10,8 @@ export interface GalleryItem {
     | "Commercial Spaces"
     | "Custom Furniture & Joinery"
     | "Completed Projects"
-    | "Before & After";
+    | "Before & After"
+    | "Vaastu Floor Planning";
   image: string; // Main display image
   images?: string[]; // Multiple photos for Completed Projects
   beforeImage?: string; // For Before & After
@@ -32,6 +33,7 @@ export const GALLERY_CATEGORIES = [
   "Custom Furniture & Joinery",
   "Completed Projects",
   "Before & After",
+  "Vaastu Floor Planning",
 ] as const;
 
 export type GalleryCategory = (typeof GALLERY_CATEGORIES)[number];
@@ -250,6 +252,28 @@ export const galleryItems: GalleryItem[] = [
     location: "Ramdaspeth, Nagpur",
     projectType: "Residential",
     description: "Transforming an outdated closed kitchen into a sleek, open-plan ergonomic cooking hub with smart storage solutions.",
+    featured: true,
+  },
+
+  // 10. Vaastu Floor Planning
+  {
+    id: "vaastu-001",
+    title: "East-Facing Villa Vaastu Floor Plan",
+    category: "Vaastu Floor Planning",
+    image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=85",
+    location: "Civil Lines, Nagpur",
+    projectType: "Residential",
+    description: "Directional zoning blueprint aligning the north-east pooja & living sanctuary, south-east kitchen, and south-west master suite with cross-ventilation.",
+    featured: true,
+  },
+  {
+    id: "vaastu-002",
+    title: "Vaastu-Compliant 4BHK Residence Layout",
+    category: "Vaastu Floor Planning",
+    image: "/process_img/design-development.jpg",
+    location: "Dharampeth, Nagpur",
+    projectType: "Concept",
+    description: "Balanced 2D spatial layout integrating Brahmasthan openness, natural morning light corridors, and clutter-free circulation for modern family living.",
     featured: true,
   },
 ];

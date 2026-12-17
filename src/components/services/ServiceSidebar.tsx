@@ -28,7 +28,7 @@ export function ServiceSidebar({ currentSlug }: ServiceSidebarProps) {
               <Link
                 key={s.slug}
                 href={`/services/${s.slug}`}
-                className={`group flex items-center justify-between rounded-xl px-4 py-3.5 text-sm font-medium transition-all duration-300 ${
+                className={`group flex items-center justify-between rounded-full px-5 py-3.5 text-sm font-medium transition-all duration-300 ${
                   isActive
                     ? "bg-[#242321] text-[#FCFBF8] shadow-sm"
                     : "bg-[#F5F2EC]/80 text-[#242321] hover:bg-[#E8E1D7] hover:text-[#9A8060]"
@@ -98,7 +98,7 @@ export function ServiceSidebar({ currentSlug }: ServiceSidebarProps) {
             asChild
             variant="accent"
             size="sm"
-            className="w-full justify-center gap-2 rounded-xl py-5 text-xs font-semibold uppercase tracking-wider shadow-md"
+            className="w-full justify-center gap-2 rounded-full py-5 text-xs font-semibold uppercase tracking-wider shadow-md"
           >
             <Link href="/contact">
               <span>Book Consultation</span>

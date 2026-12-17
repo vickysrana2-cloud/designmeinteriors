@@ -1,5 +1,4 @@
 import { siteConfig } from "@/config/site";
-import type { Blog } from "@/types/blog";
 import type { Service } from "@/types/service";
 import type { Project } from "@/types/project";
 
@@ -164,34 +163,6 @@ export function buildProjectSchema(project: Project) {
       name: project.location || "Nagpur, Maharashtra",
     },
     url: `${siteConfig.url}/projects/${project.slug}`,
-  };
-}
-
-export function buildArticleSchema(post: Blog) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: post.title,
-    description: post.excerpt,
-    image: post.coverImage || siteConfig.ogImage,
-    datePublished: post.createdAt,
-    dateModified: post.updatedAt || post.createdAt,
-    author: {
-      "@type": "Person",
-      name: post.author || siteConfig.shortName,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: "DesignMe Interiors",
-      logo: {
-        "@type": "ImageObject",
-        url: `${siteConfig.url}/designMeLogo.svg`,
-      },
-    },
-    mainEntityOfPage: {
-      "@type": "WebPage",
-      "@id": `${siteConfig.url}/blog/${post.slug}`,
-    },
   };
 }
 

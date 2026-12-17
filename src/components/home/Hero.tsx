@@ -107,7 +107,7 @@ export function Hero() {
                 {slide.eyebrow}
               </div>
 
-              <h1 className="max-w-[950px] text-white font-semibold tracking-[-0.055em] drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)] leading-[0.94] text-[56px] sm:text-[68px] md:text-[78px] lg:text-[86px] xl:text-[90px]">
+              <h1 className="font-roboto max-w-[950px] text-white font-semibold tracking-[-0.055em] drop-shadow-[0_2px_8px_rgba(0,0,0,0.45)] leading-[0.94] text-[48px] sm:text-[60px] md:text-[70px] lg:text-[68px] xl:text-[82px]">
                 {slide.title}
               </h1>
 

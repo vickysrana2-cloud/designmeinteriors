@@ -43,7 +43,7 @@ export function ServiceContent({ sections, checklist }: ServiceContentProps) {
             {checklist.map((item, idx) => (
               <div
                 key={idx}
-                className="flex items-center gap-3.5 rounded-xl border border-[#D7D0C5]/60 bg-[#F5F2EC]/60 p-3.5 transition-colors duration-200 hover:border-[#9A8060]"
+                className="flex items-center gap-3.5 rounded-full border border-[#D7D0C5]/60 bg-[#F5F2EC]/60 px-5 py-3.5 transition-colors duration-200 hover:border-[#9A8060]"
               >
                 <div className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#9A8060]/15 text-[#9A8060]">
                   <CheckCircle2 className="h-4 w-4" />
